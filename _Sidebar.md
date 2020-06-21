@@ -1,6 +1,6 @@
 #  [Home](https://github.com/Falicer/Datingapp_Team/wiki)
 
-## Team Guides
+## Team Guidelines
 
 * [Code Standards](https://github.com/Falicer/Datingapp_Team/wiki/Code-standards)
 * [Goals & Job stories](https://github.com/Falicer/Datingapp_Team/wiki/Goals-&-Job-stories)
