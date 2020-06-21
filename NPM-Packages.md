@@ -2,6 +2,10 @@
 In this dating app we use a few [NPM Packages](https://docs.npmjs.com/about-npm/).  
 These packages will be listed as followed: **NPM Package(with link to the source)** | What the package does and possible keyword explanation links.
 
+## Dev Dependencies
+* **[Eslint](https://www.npmjs.com/package/eslint)** | ESLint is a tool for identifying and reporting on patterns found in [ECMAScript](https://www.w3schools.com/js/js_es6.asp)/JavaScript code.
+* **[Nodemon](https://www.npmjs.com/package/nodemon)** | Tool for automatically restarting the node application when file changes in the directory are detected.
+
 ## Dependencies
 * **[Axios](https://www.npmjs.com/package/axios)** | Promise based HTTP client for the browser and [Node.js](https://nodejs.org/en/).
 * **[Bcrypt](https://www.npmjs.com/package/bcrypt)** | A library to help you [hash](https://techterms.com/definition/hash) passwords.
@@ -15,8 +19,4 @@ These packages will be listed as followed: **NPM Package(with link to the source
 * **[Method-override](https://www.npmjs.com/package/method-override)** | Lets you use HTTP verbs such as [PUT](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods/PUT) or [DELETE](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods/DELETE) in places where the client doesn't support it.
 * **[Mongoose](https://www.npmjs.com/package/mongoose)** | Mongoose is a [MongoDB](https://www.mongodb.com/) object modeling tool.
 * **[Passport](https://www.npmjs.com/package/passport)** | Passport is Express-compatible authentication middleware for Node.js.
-* **[Passport-local](https://www.npmjs.com/package/passport-local)** | Localized version of Passport
-
-## Dev Dependencies
-* **[Eslint](https://www.npmjs.com/package/eslint)** | ESLint is a tool for identifying and reporting on patterns found in [ECMAScript](https://www.w3schools.com/js/js_es6.asp)/JavaScript code.
-* **[Nodemon](https://www.npmjs.com/package/nodemon)** | Tool for automatically restarting the node application when file changes in the directory are detected.
+* **[Passport-local](https://www.npmjs.com/package/passport-local)** | Localized version of Passport.
