@@ -1,4 +1,4 @@
-# Current Features
+## Current Features
 * [Chatten](https://github.com/Falicer/Datingapp_Team/wiki/Features#chatten).
 * [Gifs sturen](https://github.com/Falicer/Datingapp_Team/wiki/Features#gifs-sturen).
 * [Password hashing](https://github.com/Falicer/Datingapp_Team/wiki/Features#password-hashing).
