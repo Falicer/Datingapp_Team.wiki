@@ -1,5 +1,5 @@
 # Welcome to the Wiki of our dating app!
-![Homepage](test link)
+![Welcome image](https://miro.medium.com/max/1039/1*56D27aV6HKexBFVGXX9Ccw.png)
 
 ## Team members
 **Student: [Jesse Dijkman](https://github.com/jesseDijkman1)  | 500754406**  
