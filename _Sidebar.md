@@ -1,0 +1,14 @@
+#  [Home](https://github.com/Falicer/Datingapp_Team/wiki)
+
+## Team Guides
+
+* [Code Standards](https://github.com/Falicer/Datingapp_Team/wiki/Code-standards)
+* [Goals & Job stories](https://github.com/Falicer/Datingapp_Team/wiki/Goals-&-Job-stories)
+* [Features](https://github.com/Falicer/Datingapp_Team/wiki/Features)
+
+## Technical
+* [Databasing](https://github.com/Falicer/Datingapp_Team/wiki/Databasing)
+* [Templating](https://github.com/Falicer/Datingapp_Team/wiki/Templating)
+* [NPM Packages](https://github.com/Falicer/Datingapp_Team/wiki/NPM-Packages)
+
+## Topics
