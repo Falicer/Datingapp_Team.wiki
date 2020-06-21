@@ -1,3 +1,6 @@
+## Goals
+Our team wants to provide a fun and personal dating app where the user doesn't have to worry about having a secure account and can focus on matching with other people and having fun conversations.
+
 ## The Job story
 The writing of a job story goes as following: "When **[situation]**, I want to **[motivation]**, so I can **[expected outcome]**"
 > **"When I'm on the subway with my phone in one hand, I want to be able to send GIF's or images so I can continue chatting with one hand"**
