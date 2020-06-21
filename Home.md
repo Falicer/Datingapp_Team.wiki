@@ -1,0 +1,13 @@
+# Welcome to the Wiki of our dating app!
+![Homepage](test link)
+
+## Team members
+**Student: [Jesse Dijkman](https://github.com/jesseDijkman1)  | 500754406**  
+**Student: [Raekwon Gerold](https://github.com/Falicer) | 500779225**
+
+## Introduction
+For Project Tech we created this dating app matching & combining the features we created while adding new ones. This project was interesting for us both, while sharing our knowledge and skills we created this app to the best of our efforts.
+
+## Links to the dating site
+Static version: [Link to static](https://github.com/Falicer/Datingapp_Team)  
+Deployed version: [Link to demo](https://github.com/Falicer/Datingapp_Team)
