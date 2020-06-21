@@ -12,3 +12,5 @@
 * [NPM Packages](https://github.com/Falicer/Datingapp_Team/wiki/NPM-Packages)
 * [Sources](https://github.com/Falicer/Datingapp_Team/wiki/Sources)
 ## Topics
+
+* [Database related](https://github.com/Falicer/Datingapp_Team/wiki/Database-related-topics)
