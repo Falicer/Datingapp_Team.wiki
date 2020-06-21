@@ -1,8 +1,8 @@
 # Current Features
-* [Chatten](https://github.com/Falicer/Datingapp_Team/wiki/_new#chatten).
-* [Gifs sturen](https://github.com/Falicer/Datingapp_Team/wiki/_new#gifs-sturen).
-* [Password hashing](https://github.com/Falicer/Datingapp_Team/wiki/_new#password-hashing).
-* [Login/Registreren](https://github.com/Falicer/Datingapp_Team/wiki/_new#loginregistreren).
+* [Chatten](https://github.com/Falicer/Datingapp_Team/wiki/Features#chatten).
+* [Gifs sturen](https://github.com/Falicer/Datingapp_Team/wiki/Features#gifs-sturen).
+* [Password hashing](https://github.com/Falicer/Datingapp_Team/wiki/Features#password-hashing).
+* [Login/Registreren](https://github.com/Falicer/Datingapp_Team/wiki/Features#loginregistreren).
 
 ## Chatten
 to fill
