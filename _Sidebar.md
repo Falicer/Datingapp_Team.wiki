@@ -14,7 +14,7 @@
 
 ## Topics
 
-* [Database relation](https://github.com/Falicer/Datingapp_Team/wiki/Relation-database-in-Mongodb)
+* [Database relation & Object model](https://github.com/Falicer/Datingapp_Team/wiki/Relation-database-in-Mongodb)
 * [Deploying your node app and .env](https://github.com/Falicer/Datingapp_Team/wiki/Deploy-your-node-app-and-.env-variables)
 * [Object model database](https://github.com/Falicer/Datingapp_Team/wiki/Object-model-database-in-Mongoose)
 * [Route logic in module](https://github.com/Falicer/Datingapp_Team/wiki/Split-up-route-logic-in-module)
