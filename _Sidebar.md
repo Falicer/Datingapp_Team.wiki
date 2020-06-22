@@ -16,3 +16,4 @@
 * [Database related](https://github.com/Falicer/Datingapp_Team/wiki/Database-related-topics)
 * [Using Passport.js](https://github.com/Falicer/Datingapp_Team/wiki/Using-Passport.js)
 * [Deploying your node app and .env](https://github.com/Falicer/Datingapp_Team/wiki/Deploy-your-node-app-and-.env-variables)
+* [Route logic in module](https://github.com/Falicer/Datingapp_Team/wiki/Split-up-route-logic-in-module)
