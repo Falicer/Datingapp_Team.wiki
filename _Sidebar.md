@@ -16,7 +16,6 @@
 
 * [Database relation & Object model](https://github.com/Falicer/Datingapp_Team/wiki/Relation-database-in-Mongodb)
 * [Deploying your node app and .env](https://github.com/Falicer/Datingapp_Team/wiki/Deploy-your-node-app-and-.env-variables)
-* [Object model database](https://github.com/Falicer/Datingapp_Team/wiki/Object-model-database-in-Mongoose)
 * [Route logic in module](https://github.com/Falicer/Datingapp_Team/wiki/Split-up-route-logic-in-module)
 * [Using Passport.js](https://github.com/Falicer/Datingapp_Team/wiki/Using-Passport.js)
 * [Writing your own express middleware](https://github.com/Falicer/Datingapp_Team/wiki/Write-your-own-express-middleware)
