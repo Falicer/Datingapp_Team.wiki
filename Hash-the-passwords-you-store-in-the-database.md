@@ -1,0 +1,1 @@
+## Hash the passwords you store in the database
