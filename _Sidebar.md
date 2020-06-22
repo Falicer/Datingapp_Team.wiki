@@ -3,18 +3,19 @@
 ## Team Guidelines
 
 * [Code Standards](https://github.com/Falicer/Datingapp_Team/wiki/Code-standards)
-* [Goals & Job stories](https://github.com/Falicer/Datingapp_Team/wiki/Goals-&-Job-stories)
 * [Features](https://github.com/Falicer/Datingapp_Team/wiki/Features)
+* [Goals & Job stories](https://github.com/Falicer/Datingapp_Team/wiki/Goals-&-Job-stories)
 
 ## Technical
 * [Databasing](https://github.com/Falicer/Datingapp_Team/wiki/Databasing)
-* [Templating](https://github.com/Falicer/Datingapp_Team/wiki/Templating)
 * [NPM Packages](https://github.com/Falicer/Datingapp_Team/wiki/NPM-Packages)
 * [Sources](https://github.com/Falicer/Datingapp_Team/wiki/Sources)
+* [Templating](https://github.com/Falicer/Datingapp_Team/wiki/Templating)
+
 ## Topics
 
-* [Database related](https://github.com/Falicer/Datingapp_Team/wiki/Database-related-topics)
-* [Using Passport.js](https://github.com/Falicer/Datingapp_Team/wiki/Using-Passport.js)
+* [Database relation](https://github.com/Falicer/Datingapp_Team/wiki/Relation-database-in-Mongodb)
 * [Deploying your node app and .env](https://github.com/Falicer/Datingapp_Team/wiki/Deploy-your-node-app-and-.env-variables)
+* [Using Passport.js](https://github.com/Falicer/Datingapp_Team/wiki/Using-Passport.js)
 * [Route logic in module](https://github.com/Falicer/Datingapp_Team/wiki/Split-up-route-logic-in-module)
 * [Writing your own express middleware](https://github.com/Falicer/Datingapp_Team/wiki/Write-your-own-express-middleware)
