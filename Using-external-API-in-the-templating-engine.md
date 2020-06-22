@@ -1,0 +1,1 @@
+## Fetch an external API from the server and render that data in the templating engine
