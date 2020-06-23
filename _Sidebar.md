@@ -14,7 +14,7 @@
 
 ## Topics
 
-* [Database relation & Object model](https://github.com/Falicer/Datingapp_Team/wiki/Relation-database-in-Mongodb)
+* [Database relation & Object model](https://github.com/Falicer/Datingapp_Team/wiki/Relation-&-Object-modelling-in-MongoDB)
 * [Deploying your node app and .env](https://github.com/Falicer/Datingapp_Team/wiki/Deploy-your-node-app-and-.env-variables)
 * [Password Hashing](https://github.com/Falicer/Datingapp_Team/wiki/Hash-the-passwords-you-store-in-the-database)
 * [Route logic in module](https://github.com/Falicer/Datingapp_Team/wiki/Split-up-route-logic-in-module)
