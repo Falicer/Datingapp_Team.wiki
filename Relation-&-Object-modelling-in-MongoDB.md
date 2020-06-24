@@ -45,10 +45,9 @@ Jesse took a similar approach for previous assignment in which you would have a 
 
 This approach isn't too bad, but I think it would be more logical to have a chat collection instead of a matches collection. A chat document contains all the messages and the id of the match. I think it's better to keep your match object inside the user document in which you store the match id, other user id ,name and image  (for displaying them on the matches page) and the chat id. 
 
-<details>
-<summary>Database relation | Image</summary>
-<img src="https://i.gyazo.com/c890a50448d4baeb01990c080b7809f7.png" alt="Image DB relationships">
-</details>
+![Screenshot mongo new data](https://i.gyazo.com/c890a50448d4baeb01990c080b7809f7.png)
+
+
 
 
 ## Use mongoose to object model your database
