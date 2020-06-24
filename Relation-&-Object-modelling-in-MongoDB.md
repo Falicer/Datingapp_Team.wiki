@@ -66,6 +66,8 @@ const generateId = () => new _emptyModel()._id
 With this function I can create different subdocument with same id, which makes searching/querying for them easier. 
 
 ```js
+/* === User Model === */
+
 const { model, Schema, Types } = require("mongoose")
 
 const MatchSchema = new Schema({
@@ -102,6 +104,34 @@ const UserSchema = new Schema({
 const Model = model("user", UserSchema)
 
 module.exports = Model
+
+/* === Chat Model === */
+
+const MessageSchema = new Schema({
+  type: String,
+  content: String, // Either a link to a gipihy or text message
+  userId: Types.ObjectId,
+  date: {
+    type: Date,
+    default: Date.now,
+  },
+})
+
+const ChatSchema = new Schema(
+  {
+    matchId: {
+      type: Types.ObjectId,
+      required: true,
+    },
+    messages: [MessageSchema],
+  },
+  { timestamps: true }
+)
+
+const Model = model("chat", ChatSchema)
+
+module.exports = Model
+
 ```
 
 ### Sources
