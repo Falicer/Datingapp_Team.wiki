@@ -2,9 +2,9 @@
 
 ## Team Guidelines
 
+* [Goals & Job stories](https://github.com/Falicer/Datingapp_Team/wiki/Goals-&-Job-stories)
 * [Code Standards](https://github.com/Falicer/Datingapp_Team/wiki/Code-standards)
 * [Features](https://github.com/Falicer/Datingapp_Team/wiki/Features)
-* [Goals & Job stories](https://github.com/Falicer/Datingapp_Team/wiki/Goals-&-Job-stories)
 
 ## Technical
 * [Databasing](https://github.com/Falicer/Datingapp_Team/wiki/Databasing)
