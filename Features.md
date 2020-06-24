@@ -5,6 +5,9 @@
 * [Login/Registreren](https://github.com/Falicer/Datingapp_Team/wiki/Features#loginregistreren).
 
 **Feature Requirements:**
+- **Log in & Register**
+- **Matching**
+- **User profiles**
 - **Matching function** (Liking, Disliking)
 - **API (for the GIF's)**
 - **Database for storing the messages**
@@ -15,13 +18,8 @@
   - Send image button
   - Text input for sending normal messages
   - Use camera option
-- **[I/O?](https://techterms.com/definition/io#:~:text=I%2FO,will%20appear%20on%20the%20screen.)**
+- **([I/O?](https://techterms.com/definition/io#:~:text=I%2FO,will%20appear%20on%20the%20screen.))**
 
-**Project "Requirements":**<br>
-_Requirements for making the app work, aren't required for making the feature. I can fake these requirements/features_
-- Log in & Register
-- Matching
-- User profiles
 
 ---
 
