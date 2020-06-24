@@ -1,6 +1,5 @@
 # Topic - Jesse
 
-## Try to implement some sort of relational database in mongdbo
 It's a weird thing to do, you have a database like MongoDB that is meant to be non-relational and NoSQL. You use MongoDB for keeping your database simple why add more complexity? Well to be honest you don't need to have everything being relational; just some parts. You can embed data in other data and create a one-to-one relationship between them. The reason for doing this is to keep the read operations to a minimum. You need to keep your data calls to a minimum and this is good approach. 
 
 MongoDB gives a good example of how this is done, and it's actually really easy.
