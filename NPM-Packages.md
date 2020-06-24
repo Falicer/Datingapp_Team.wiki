@@ -20,3 +20,5 @@ These packages will be listed as followed: **NPM Package(with link to the source
 * **[Mongoose](https://www.npmjs.com/package/mongoose)** | Mongoose is a [MongoDB](https://www.mongodb.com/) object modeling tool.
 * **[Passport](https://www.npmjs.com/package/passport)** | Passport is Express-compatible authentication middleware for Node.js.
 * **[Passport-local](https://www.npmjs.com/package/passport-local)** | Localized version of Passport.
+* **[Email-Validator](https://www.npmjs.com/package/email-validator)** | Email verification.
+* **[Multer](https://www.npmjs.com/package/multer)** | Easy image uploading
