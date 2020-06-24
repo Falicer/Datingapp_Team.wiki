@@ -41,7 +41,7 @@ The reason for having the match document as a nested document is because you don
 
 Jesse took a similar approach for previous assignment in which you would have a user collection and matches collection. In the user collection you have user documents that contain data about the person (name, age, etc..), and you have an array of match ids that you can use to search in the matches collection for certain matches. The matches collection contains of match documents that store the chat messages and both user ids.
 
-**image**
+![Screenshot mongo old data](https://github.com/Falicer/Datingapp_Team/blob/master/assets/images/Screenshot%202020-06-25%20at%2000.40.44.png)
 
 This approach isn't too bad, but I think it would be more logical to have a chat collection instead of a matches collection. A chat document contains all the messages and the id of the match. I think it's better to keep your match object inside the user document in which you store the match id, other user id ,name and image  (for displaying them on the matches page) and the chat id. 
 
