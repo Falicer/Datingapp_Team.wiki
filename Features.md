@@ -32,17 +32,17 @@ The MoSCoW method is used for getting your priorities straight. There are lots o
 - **User accounts**<br>
 
 - **API (for the GIF's)**<br>
-The feature is based on sending GIF's (or images). I can't manually collect GIF's for the feature to use; someone already did that for me. This why I need to look for an API from which I can retrieve GIF's. The API I have my eye on is the [Giphy API](https://developers.giphy.com/); also used by Tinder.
+To make it possible for users to send GIF's you don't want to manually select as many GIF's as you can and store them, you use an API. This why we need to look for an API from which we can retrieve GIF's. The API we are going to use is the [Giphy API](https://developers.giphy.com/); also used by Tinder.
 
 - **Database for storing the messages**<br>
-There is no point in making a chat feature without storing the messages; thus I need to use a database. This is most likely going to be [MongoDB](https://www.mongodb.com/cloud/atlas/lp/try2?utm_source=google&utm_campaign=gs_emea_netherlands_search_brand_atlas_desktop&utm_term=mongodb&utm_medium=cpc_paid_search&utm_ad=e&gclid=EAIaIQobChMIsdHzi7no6QIVwp13Ch3GlAYkEAAYASAAEgIq8fD_BwE)
+There is no point in making a chat feature without storing the messages; thus we need to use a database. This is most likely going to be [MongoDB](https://www.mongodb.com/cloud/atlas/lp/try2?utm_source=google&utm_campaign=gs_emea_netherlands_search_brand_atlas_desktop&utm_term=mongodb&utm_medium=cpc_paid_search&utm_ad=e&gclid=EAIaIQobChMIsdHzi7no6QIVwp13Ch3GlAYkEAAYASAAEgIq8fD_BwE)
 
 - **Chat form**
   - **Send GIF button**
   - **Text input for sending normal messages**
 
 - **GIF's overview/grid**<br>
-I need away to show the GIF's so the user can pick and send one. This overview will display by default the most popular GIF's.
+We need a way to show the GIF's so the users can pick and send one. This overview will display by default the most popular GIF's.
 ---
 
 ### Should have(s)
