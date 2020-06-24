@@ -1,3 +1,5 @@
+# Topic - Jesse
+
 ## Try to implement some sort of relational database in mongdbo
 It's a weird thing to do, you have a database like MongoDB that is meant to be non-relational and NoSQL. You use MongoDB for keeping your database simple why add more complexity? Well to be honest you don't need to have everything being relational; just some parts. You can embed data in other data and create a one-to-one relationship between them. The reason for doing this is to keep the read operations to a minimum. You need to keep your data calls to a minimum and this is good approach. 
 
@@ -31,6 +33,17 @@ In this example you have two documents, the patron and address document. The dow
   }
 }
 ```
+
+A way to use this approach in our dating app, we had three main pieces of data in mind. We need a user document, a match document and a chat document. We need a user document for storing all the personal data and closely related data like matches, likes, dislikes. We also need a match document, or in our case a subdocument inside the user document. And finally we will need a chat document for storing chat related data, mainly messages. You don't want to store this inside the user because you don't always need this data, only when your in a chat. Also the chat document can get a lot bigger than the other documents because of the messages.
+
+**Why have match as a subdocument**
+The reason for having the match document as a nested document is because you don't need that much data inside the match document itself. Data that could be stored on a match document is: the other user account, and the chat id, and that's it. You don't need to keep it in a separate collection.
+
+Jesse took a similar approach for previous assignment in which you would have a user collection and matches collection. In the user collection you have user documents that contain data about the person (name, age, etc..), and you have an array of match ids that you can use to search in the matches collection for certain matches. The matches collection contains of match documents that store the chat messages and both user ids.
+
+**image**
+
+This approach isn't too bad, but I think it would be more logical to have a chat collection instead of a matches collection. A chat document contains all the messages and the id of the match. I think it's better to keep your match object inside the user document in which you store the match id, other user id ,name and image  (for displaying them on the matches page) and the chat id. 
 
 <details>
 <summary>Database relation | Image</summary>
