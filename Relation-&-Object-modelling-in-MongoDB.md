@@ -36,20 +36,20 @@ In this example you have two documents, the patron and address document. The dow
 
 A way to use this approach in our dating app, we had three main pieces of data in mind. We need a user document, a match document and a chat document. We need a user document for storing all the personal data and closely related data like matches, likes, dislikes. We also need a match document, or in our case a subdocument inside the user document. And finally we will need a chat document for storing chat related data, mainly messages. You don't want to store this inside the user because you don't always need this data, only when your in a chat. Also the chat document can get a lot bigger than the other documents because of the messages.
 
-**Why have match as a subdocument**
+**Why have match as a subdocument**<br>
 The reason for having the match document as a nested document is because you don't need that much data inside the match document itself. Data that could be stored on a match document is: the other user account, and the chat id, and that's it. You don't need to keep it in a separate collection.
 
 Jesse took a similar approach for previous assignment in which you would have a user collection and matches collection. In the user collection you have user documents that contain data about the person (name, age, etc..), and you have an array of match ids that you can use to search in the matches collection for certain matches. The matches collection contains of match documents that store the chat messages and both user ids.
 
-**Old user document**
+**Old user document**<br>
 ![Screenshot mongo old data](https://github.com/Falicer/Datingapp_Team/blob/master/assets/images/Screenshot%202020-06-25%20at%2000.40.44.png)
 
 This approach isn't too bad, but I think it would be more logical to have a chat collection instead of a matches collection. A chat document contains all the messages and the id of the match. I think it's better to keep your match object inside the user document in which you store the match id, other user id ,name and image  (for displaying them on the matches page) and the chat id. 
 
-**Current user document**
+**Current user document**<br>
 ![Screenshot mongo new data user document](https://github.com/Falicer/Datingapp_Team/blob/master/assets/images/Screenshot%202020-06-25%20at%2001.04.59.png)
 
-**Current chat document**
+**Current chat document**<br>
 ![Screenshot mongo new data chat document](https://github.com/Falicer/Datingapp_Team/blob/master/assets/images/Screenshot%202020-06-25%20at%2001.05.26.png)
 
 ## Use mongoose to object model your database
