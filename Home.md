@@ -9,5 +9,4 @@
 For Project Tech we created this dating app matching & combining the features we created while adding new ones. This project was interesting for us both, while sharing our knowledge and skills we created this app to the best of our efforts.
 
 ## Links to the dating site
-Static version: [Link to static](https://github.com/Falicer/Datingapp_Team)  
-Deployed version: [Link to demo](https://github.com/Falicer/Datingapp_Team)
+Deployed version: [Link to demo](https://dating-app-team.herokuapp.com/login)
