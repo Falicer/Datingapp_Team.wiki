@@ -41,31 +41,41 @@ The reason for having the match document as a nested document is because you don
 
 Jesse took a similar approach for previous assignment in which you would have a user collection and matches collection. In the user collection you have user documents that contain data about the person (name, age, etc..), and you have an array of match ids that you can use to search in the matches collection for certain matches. The matches collection contains of match documents that store the chat messages and both user ids.
 
+**Old user document**
 ![Screenshot mongo old data](https://github.com/Falicer/Datingapp_Team/blob/master/assets/images/Screenshot%202020-06-25%20at%2000.40.44.png)
 
 This approach isn't too bad, but I think it would be more logical to have a chat collection instead of a matches collection. A chat document contains all the messages and the id of the match. I think it's better to keep your match object inside the user document in which you store the match id, other user id ,name and image  (for displaying them on the matches page) and the chat id. 
 
-![Screenshot mongo new data](https://i.gyazo.com/c890a50448d4baeb01990c080b7809f7.png)
+**Current user document**
+![Screenshot mongo new data user document](https://github.com/Falicer/Datingapp_Team/blob/master/assets/images/Screenshot%202020-06-25%20at%2001.04.59.png)
 
-
-
+**Current chat document**
+![Screenshot mongo new data chat document](https://github.com/Falicer/Datingapp_Team/blob/master/assets/images/Screenshot%202020-06-25%20at%2001.05.26.png)
 
 ## Use mongoose to object model your database
-Although MongoDB isn't really meant to be relational, you can sort of achieve it. With Mongoose you can easily nest schemas and create sub-documents. You sometimes want to have sub-documents because they make more sense that way. For the dating app I nest a "match" schema inside the user schema. I did this because the user is the only one that needs access to it. This could have been achieved by creating a seperate document and referring the id inside the user. The way I did it is that I have a "match" schema that is nested in both users when they have a match. When creating the match I store the same `_id` in both user matches.
+Although MongoDB isn't really meant to be relational, you can sort of achieve it. With Mongoose you can easily nest schemas and create subdocuments. You sometimes want to have subdocuments because they make more sense that way. For the dating app I nest a `match` schema inside the `user` schema. I did this because the user is the only one that needs access to it. This could have been achieved by creating a seperate document and referring the id inside the user. The way I did it is that I have a `match` schema that is nested in both users when they have a match. When creating the match I store the same `_id` in both match subdocuments inside both users.
+
+To generate an id you can create an empty schema and retrieve the id from it. When you don't save it, it won't be stored on the database.
+```js
+const { Schema, model } = require("mongoose")
+
+const emptySchema = new Schema({})
+const emptyModel = model("_", _schema)
+const generateId = () => new _emptyModel()._id
+```
+
+With this function I can create different subdocument with same id, which makes searching/querying for them easier. 
 
 ```js
 const { model, Schema, Types } = require("mongoose")
 
 const MatchSchema = new Schema({
   user: {
-    _id: Types.ObjectId,
-    name: String,
-    image_src: String,
+    _id: Types.ObjectId, // Define type as ObjectId (MongoDB "primary" key)
+    name: String, // Use the name and image_src for the matches page, no need to have an extra search operation for the other user
+    image_src: String, 
   },
-  chatId: {
-    type: Types.ObjectId,
-    ref: "chat",
-  },
+  chatId: Types.ObjectId,
 })
 
 const UserSchema = new Schema({
@@ -85,15 +95,16 @@ const UserSchema = new Schema({
   age: Number,
   gender: String,
   sexuality: String,
-  likesReceived: [{ type: Types.ObjectId, ref: "user" }], // Collect likes received (store other user ids)
-  matches: [MatchSchema],
+  likesReceived: [{ type: Types.ObjectId }], // Collect likes received (store other user ids)
+  dislikesReceived: [{ type: Types.ObjectId }], // Collect likes received (store other user ids)
+  matches: [MatchSchema], // Subdocument
 })
 
 const Model = model("user", UserSchema)
 
 module.exports = Model
-
 ```
 
 ### Sources
 - https://docs.mongodb.com/manual/tutorial/model-embedded-one-to-one-relationships-between-documents/
+- https://zellwk.com/blog/mongoose-subdocuments/
