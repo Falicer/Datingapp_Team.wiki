@@ -19,6 +19,5 @@
 * [Password Hashing](https://github.com/Falicer/Datingapp_Team/wiki/Hash-the-passwords-you-store-in-the-database)
 * [Route logic in module](https://github.com/Falicer/Datingapp_Team/wiki/Split-up-route-logic-in-module)
 * [Using an external API in the templating engine](https://github.com/Falicer/Datingapp_Team/wiki/Using-external-API-in-the-templating-engine)
-* [Using Passport.js](https://github.com/Falicer/Datingapp_Team/wiki/Using-Passport.js)
 * [Writing your own express middleware](https://github.com/Falicer/Datingapp_Team/wiki/Write-your-own-express-middleware)
 * [Sources if needed](https://github.com/Falicer/Datingapp_Team/wiki/Sources)
