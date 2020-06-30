@@ -1,3 +1,5 @@
+[Live version](https://dating-app-team.herokuapp.com/login) of this application
+
 ## Deploy your node app and .env variables
 For deployment we used Heroku, because it's cheap and quite easy. Heroku is a free and fairly easy to use cloudplatform. You can link your Github to your app for continues deployment (we didn't do that). There are only a few things you need to keep in mind when deploying:
 - Include your environment variables
@@ -48,6 +50,6 @@ This will open a new window on the verification page (oAuth). When you've done t
 ⚡️ git add .
 ⚡️ git commit -m "Ready to deploy"
 ⚡️ git push heroku master
-```
+``` 
 
 
