@@ -1,5 +1,8 @@
 [Live version](https://dating-app-team.herokuapp.com/login) of this application
 
+**NOTE:**
+Because Heroku resets it's dynos (files) every 24 hours. You won't be able to see the other user images (at least not the older users). This isn't a bug, this is just how Heroku works. To fix this I would have to store the images on a database
+
 ## Deploy your node app and .env variables
 For deployment we used Heroku, because it's cheap and quite easy. Heroku is a free and fairly easy to use cloudplatform. You can link your Github to your app for continues deployment (we didn't do that). There are only a few things you need to keep in mind when deploying:
 - Include your environment variables
