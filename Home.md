@@ -10,3 +10,13 @@ For Project Tech we created this dating app matching & combining the features we
 
 ## Links to the dating site
 Deployed version: [Link to demo](https://dating-app-team.herokuapp.com/login)
+
+**Test accounts**<br>
+```
+Email: johndoe@live.nl
+Password: 1234567890A
+```
+```
+Email: janedoe@live.nl
+Password: 1234567890A
+```
